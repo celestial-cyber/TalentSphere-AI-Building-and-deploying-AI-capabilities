@@ -1,0 +1,74 @@
+mkdir ai-resume-analyser
+cd ai-resume-analyser
+
+git init
+
+python -m venv venv
+
+.\venv\Scripts\Activate.ps1
+
+
+
+===================================
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\venv\Scripts\Activate.ps1
+==============================================
+
+mkdir app
+mkdir app\core
+mkdir app\api
+mkdir app\models
+mkdir app\schemas
+mkdir app\services
+mkdir app\modules
+mkdir app\modules\document_processing
+mkdir app\modules\information_extraction
+mkdir app\modules\matching_engine
+mkdir app\modules\report_generation
+mkdir storage
+mkdir tests
+mkdir ml_models
+
+========================================================================
+python -m pip install "uvicorn[standard]"
+
+verify installation python -m uvicorn --version
+
+
+
+Step 5 – Test your application
+Open:
+- http://127.0.0.1:8000
+- http://127.0.0.1:8000/health
+- http://127.0.0.1:8000/docs
+
+
+python.exe -m pip install --upgrade pip
+
+
+run the application 
+python -m uvicorn app.main:app --reload
+
+
+pip install fastapi uvicorn
+
+
+python -m pip install pymupdf pdfplumber python-multipart
+
+
+
+//run the server 
+python -m uvicorn app.main:app --reload
+
+python -m pip install pytesseract Pillow
+
+python -m pip show pytesseract
+
+
+
+Test-Path "D:\tessaract\tesseract.exe"
+
+restart the FastAPI Server 
+
+
+python -c "import pytesseract; pytesseract.pytesseract.tesseract_cmd = r'D:\tessaract\tesseract.exe'; print(pytesseract.get_tesseract_version())"
